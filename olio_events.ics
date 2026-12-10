@@ -7,7 +7,7 @@ X-WR-CALNAME:Olio Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:c63551da-7780-4789-98a9-013270ddaa8a@viewcy.olio
-DTSTAMP:20261208T233633Z
+DTSTAMP:20261210T031532Z
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
 SUMMARY:Olio Film Club: Hirokazu Kore-eda's After Life
@@ -54,8 +54,34 @@ DESCRIPTION:Join us for the very first screening of Olio's new Film Club!Po
 URL:https://www.viewcy.com/event/olio_film_club_hirok
 END:VEVENT
 BEGIN:VEVENT
+UID:86de8792-1833-4b36-9efa-9c23c6a3ca1b@viewcy.olio
+DTSTAMP:20261210T031532Z
+DTSTART:20270101T020000Z
+DTEND:20270101T080000Z
+SUMMARY:The Best Ever NYE Party
+DESCRIPTION:New Year's Eve at the Olio Lighthouse! It's True! Believe it! W
+ e got you!&nbsp\;New Year's can be a complicated time. Many parties are ex
+ pensive and you have no idea if they'll even be fun. You want to be with a
+ ll your friends in a nice setting but it's gotta feel festive\, too.&nbsp\
+ ;It's also a time when we feel reflective and want to say goodbye to the y
+ ear in a meaningful way and step into some newness in 2027.&nbsp\;We've se
+ en events that are very "mindful and intentional" and we've seen parties t
+ hat are straight up drinking and partying with no filters. This year\, Oli
+ o is stepping in to give our community the NYE party that touches a little
+  bit of all the things we want.&nbsp\;Time for gratitude and reflection ab
+ out 2026 (Write it\, get it out\, throw it in the wood stove)Hopes and int
+ entions for 2027&nbsp\;Fun outfits! Dress as your best 2027 selfSome perfo
+ rmances and communal ritualsHouse party vibesDancing and singingNew Year's
+  kiss? New Year's Kiss!&nbsp\;Close friends and new friendsA disco ball th
+ at drops at midnightEat grapes under the table&nbsp\;1am Pizza&nbsp\;DJ&nb
+ sp\; to keep us dancing til we drop&nbsp\;Cash barBest New Year's Ever!&nb
+ sp\;*Members get $35 off their ticket &lt\;3&nbsp\;\n\nTickets & info: htt
+ ps://www.viewcy.com/event/party_on_the_middle_p
+URL:https://www.viewcy.com/event/party_on_the_middle_p
+END:VEVENT
+BEGIN:VEVENT
 UID:08693b01-b9f9-44a4-897d-c2dd1e321e88@viewcy.olio
-DTSTAMP:20261208T233633Z
+DTSTAMP:20261210T031532Z
 DTSTART:20270107T003000Z
 DTEND:20270107T023000Z
 SUMMARY:Live Music Night: Local Frequencies\, The NYC Sound
@@ -116,8 +142,35 @@ DESCRIPTION:This evening is all about exploring the music\, art\, and socia
 URL:https://www.viewcy.com/event/live_music_night_nat
 END:VEVENT
 BEGIN:VEVENT
+UID:262c365b-3b67-42b7-a22d-f376ef9402b7@viewcy.olio
+DTSTAMP:20261210T031532Z
+DTSTART:20270113T000000Z
+DTEND:20270113T013000Z
+SUMMARY:Pay Attention Poetry Club
+DESCRIPTION:“Lessons for living a life: Pay attention. Be astonished. Tel
+ l about it.” –Mary OliverPay Attention Poetry Society: A gathering cen
+ tered around the practice of paying attention and the art of being astonis
+ hed. We will read poetry by Mary Oliver and others with themes of nature\,
+  observation\, and awe. We will write poems (prose is allowed!) individual
+ ly and as groups with a focus on our senses to describe our environment. W
+ e will share (sharing is optional!) and celebrate what we wrote. No experi
+ ence necessary–even if you have never read poetry\, even if you have nev
+ er written creatively. &nbsp\;This is not a writing class. This is a payin
+ g attention club that uses poetry as a path\, not a destination. All that 
+ is needed is a curiosity about deepening your perspective\, heightening yo
+ ur observations\, and an openness to delight in the seemingly small things
+ –all with other people who share this curiosity. &nbsp\;Leading the club
+  are Olio members\, Adina\, Alli and Ariel.&nbsp\;Ariel Lauryn is a word-l
+ over passionate about creating with others\, who takes particular delight 
+ in nature and people-watching on the subway. Ariel is a theater maker\, pu
+ ppeteer\, and movement teacher for actors\, with an MFA in ensemble-based 
+ devising (which means writing stories as a group).\n\nTickets & info: http
+ s://www.viewcy.com/event/pay_attention_poetry
+URL:https://www.viewcy.com/event/pay_attention_poetry
+END:VEVENT
+BEGIN:VEVENT
 UID:d5a2b78f-dcd5-4965-a7ba-28e889449384@viewcy.olio
-DTSTAMP:20261208T233633Z
+DTSTAMP:20261210T031532Z
 DTSTART:20270115T170000Z
 DTEND:20270122T180000Z
 SUMMARY:OlioTrip Guatemala: From Antigua to Lake Atitlán
@@ -165,7 +218,7 @@ URL:https://www.viewcy.com/event/oliotrip_guatemala_o
 END:VEVENT
 BEGIN:VEVENT
 UID:fca9d00f-07ee-4490-a56c-5a0d48d42b65@viewcy.olio
-DTSTAMP:20261208T233633Z
+DTSTAMP:20261210T031532Z
 DTSTART:20270119T000000Z
 DTEND:20270119T020000Z
 SUMMARY:Good Grief: A 4-part Writing Workshop
@@ -214,7 +267,7 @@ URL:https://www.viewcy.com/event/good_grief_a_4part
 END:VEVENT
 BEGIN:VEVENT
 UID:88620976-d131-4ecd-b37d-a230905b65d7@viewcy.olio
-DTSTAMP:20261208T233633Z
+DTSTAMP:20261210T031532Z
 DTSTART:20270210T000000Z
 DTEND:20270210T023000Z
 SUMMARY:Family Constellations: Rewriting the Patterns in our Relationships\
