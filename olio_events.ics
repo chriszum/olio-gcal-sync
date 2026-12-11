@@ -7,7 +7,7 @@ X-WR-CALNAME:Olio Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:c63551da-7780-4789-98a9-013270ddaa8a@viewcy.olio
-DTSTAMP:20261210T031532Z
+DTSTAMP:20261211T055649Z
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
 SUMMARY:Olio Film Club: Hirokazu Kore-eda's After Life
@@ -54,11 +54,43 @@ DESCRIPTION:Join us for the very first screening of Olio's new Film Club!Po
 URL:https://www.viewcy.com/event/olio_film_club_hirok
 END:VEVENT
 BEGIN:VEVENT
+UID:0137d95a-5af1-4d93-b144-bd7f1a36068f@viewcy.olio
+DTSTAMP:20261211T055649Z
+DTSTART:20261222T000000Z
+DTEND:20261222T020000Z
+SUMMARY:Olio Parallel Play: Winter Solstice Edition
+DESCRIPTION:Olio Parallel Play: Winter Solstice EditionIt’s the longest n
+ ight of the year and we’re bringing back Olio Parallel Play\, this time 
+ with gingerbread folk\, holiday-themed crafting\, and solstice drinks to w
+ arm you right up.Olio Parallel Play is a gathering aimed to cleanse off th
+ e work day and spend time focusing on one thing that you love. You're invi
+ ted to put the phone and laptop away\, bring a hobby or craft that you enj
+ oy (and maybe haven't been making enough time for)\, and indulge in the co
+ mpany of other lovely people\, good music\, and cozy holiday magic.Waterco
+ lor\, crochet\, read a book\, write the next Great American Novel\, do a c
+ rossword puzzle - anything you cherish that puts you in a flow state. We
+ ’ll play music and drop into ninety minutes of focus to restore our over
+ stimulated brains &lt\;3 then we'll spend an hour hanging and unwinding.Ev
+ ening flow:* Arrive\, grab a drink\, brush off the work day (half an hour)
+ * Circle up and introduce ourselves and what we are going to work on this 
+ evening.* One and a half hour of deep focus* Make-your-own-gingerbread per
+ son or grab and solstice drinks in the bar area if you want to flow with t
+ he magic of the solstice.** One hour of open time to chat about our projec
+ ts\, have a drink\, dance a little and be on our merry way. You'll leave u
+ plifted\, proud of yourself and the community you are a part of.&nbsp\;Led
+  by Olio member Adri Tavares. Adri is a performance artist\, writer and cl
+ own who likes to curate playful spaces where people can find flow together
+ . she moonlights as a lonely genderfluid cockroach at the end of the world
+ .Join us to close out the year and set yourself up for a magical 2027!\n\n
+ Tickets & info: https://www.viewcy.com/event/olio_parallel_play_w
+URL:https://www.viewcy.com/event/olio_parallel_play_w
+END:VEVENT
+BEGIN:VEVENT
 UID:86de8792-1833-4b36-9efa-9c23c6a3ca1b@viewcy.olio
-DTSTAMP:20261210T031532Z
+DTSTAMP:20261211T055649Z
 DTSTART:20270101T020000Z
 DTEND:20270101T080000Z
-SUMMARY:The Best Ever NYE Party
+SUMMARY:NYE at the Olio Lighthouse 
 DESCRIPTION:New Year's Eve at the Olio Lighthouse! It's True! Believe it! W
  e got you!&nbsp\;New Year's can be a complicated time. Many parties are ex
  pensive and you have no idea if they'll even be fun. You want to be with a
@@ -80,8 +112,40 @@ DESCRIPTION:New Year's Eve at the Olio Lighthouse! It's True! Believe it! W
 URL:https://www.viewcy.com/event/party_on_the_middle_p
 END:VEVENT
 BEGIN:VEVENT
+UID:97e88b1a-e633-4694-bef6-255489edc5e3@viewcy.olio
+DTSTAMP:20261211T055649Z
+DTSTART:20270106T000000Z
+DTEND:20270106T013000Z
+SUMMARY:Tastemakers Club: Sharing New Music in Community
+DESCRIPTION:Tastemakers is a club for building community through sharing mu
+ sic.Come to share what you’ve been listening to\, get to know people thr
+ ough their taste in music\, discover new artists\, and grow your own taste
+  in music.For our first session\, we will come together to share our answe
+ rs to the following question:What song was most meaningful to you in 2026\
+ , and why?Your song selection does not have to have been released in 2026.
+  It does not have to be your data driven “top song of the year”. It sh
+ ould be something that resonates with you and that you want to share with 
+ the group.We’ll drink wine\, listen to some bangers\, make new friends\,
+  and reflect on our years together. After the event\, you’ll receive a p
+ laylist of what we listened to that night\, and new musical frontiers to e
+ xplore in 2027.Please keep your selections in the 3-4 minute range so we c
+ an listen to as many people’s shares as possible. Come prepared to talk 
+ about why you chose this song and how it relates to what you went through 
+ this year.You don’t have to be a music aficionado to join\, just bring y
+ our enthusiasm and an open ear. If you don’t want to share a song\, and 
+ you just want to listen to other people’s shares\, that’s welcome too.
+ Hosted by Olio members Lylia Li and Mark DavisLylia Li is an artist and wr
+ iter. She publishes an advice column where instead of advice\, you get son
+ g recommendations that speak to what you’re going through. Read or liste
+ n on Spotify.Mark Davis is a photographer and (former) musician and top 1%
+  of Olivia Rodrigo listeners on Spotify. He hosts Dharma Listening Night w
+ ith Brooklyn Insight Sangha.\n\nTickets & info: https://www.viewcy.com/eve
+ nt/tastemakers_club_sha
+URL:https://www.viewcy.com/event/tastemakers_club_sha
+END:VEVENT
+BEGIN:VEVENT
 UID:08693b01-b9f9-44a4-897d-c2dd1e321e88@viewcy.olio
-DTSTAMP:20261210T031532Z
+DTSTAMP:20261211T055649Z
 DTSTART:20270107T003000Z
 DTEND:20270107T023000Z
 SUMMARY:Live Music Night: Local Frequencies\, The NYC Sound
@@ -143,7 +207,7 @@ URL:https://www.viewcy.com/event/live_music_night_nat
 END:VEVENT
 BEGIN:VEVENT
 UID:262c365b-3b67-42b7-a22d-f376ef9402b7@viewcy.olio
-DTSTAMP:20261210T031532Z
+DTSTAMP:20261211T055649Z
 DTSTART:20270113T000000Z
 DTEND:20270113T013000Z
 SUMMARY:Pay Attention Poetry Club
@@ -170,7 +234,7 @@ URL:https://www.viewcy.com/event/pay_attention_poetry
 END:VEVENT
 BEGIN:VEVENT
 UID:d5a2b78f-dcd5-4965-a7ba-28e889449384@viewcy.olio
-DTSTAMP:20261210T031532Z
+DTSTAMP:20261211T055649Z
 DTSTART:20270115T170000Z
 DTEND:20270122T180000Z
 SUMMARY:OlioTrip Guatemala: From Antigua to Lake Atitlán
@@ -218,7 +282,7 @@ URL:https://www.viewcy.com/event/oliotrip_guatemala_o
 END:VEVENT
 BEGIN:VEVENT
 UID:fca9d00f-07ee-4490-a56c-5a0d48d42b65@viewcy.olio
-DTSTAMP:20261210T031532Z
+DTSTAMP:20261211T055649Z
 DTSTART:20270119T000000Z
 DTEND:20270119T020000Z
 SUMMARY:Good Grief: A 4-part Writing Workshop
@@ -267,7 +331,7 @@ URL:https://www.viewcy.com/event/good_grief_a_4part
 END:VEVENT
 BEGIN:VEVENT
 UID:88620976-d131-4ecd-b37d-a230905b65d7@viewcy.olio
-DTSTAMP:20261210T031532Z
+DTSTAMP:20261211T055649Z
 DTSTART:20270210T000000Z
 DTEND:20270210T023000Z
 SUMMARY:Family Constellations: Rewriting the Patterns in our Relationships\
