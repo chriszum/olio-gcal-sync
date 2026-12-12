@@ -7,7 +7,7 @@ X-WR-CALNAME:Olio Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:c63551da-7780-4789-98a9-013270ddaa8a@viewcy.olio
-DTSTAMP:20261211T055649Z
+DTSTAMP:20261212T055616Z
 DTSTART:20261218T000000Z
 DTEND:20261218T023000Z
 SUMMARY:Olio Film Club: Hirokazu Kore-eda's After Life
@@ -55,7 +55,7 @@ URL:https://www.viewcy.com/event/olio_film_club_hirok
 END:VEVENT
 BEGIN:VEVENT
 UID:0137d95a-5af1-4d93-b144-bd7f1a36068f@viewcy.olio
-DTSTAMP:20261211T055649Z
+DTSTAMP:20261212T055616Z
 DTSTART:20261222T000000Z
 DTEND:20261222T020000Z
 SUMMARY:Olio Parallel Play: Winter Solstice Edition
@@ -87,7 +87,7 @@ URL:https://www.viewcy.com/event/olio_parallel_play_w
 END:VEVENT
 BEGIN:VEVENT
 UID:86de8792-1833-4b36-9efa-9c23c6a3ca1b@viewcy.olio
-DTSTAMP:20261211T055649Z
+DTSTAMP:20261212T055616Z
 DTSTART:20270101T020000Z
 DTEND:20270101T080000Z
 SUMMARY:NYE at the Olio Lighthouse 
@@ -113,7 +113,7 @@ URL:https://www.viewcy.com/event/party_on_the_middle_p
 END:VEVENT
 BEGIN:VEVENT
 UID:97e88b1a-e633-4694-bef6-255489edc5e3@viewcy.olio
-DTSTAMP:20261211T055649Z
+DTSTAMP:20261212T055616Z
 DTSTART:20270106T000000Z
 DTEND:20270106T013000Z
 SUMMARY:Tastemakers Club: Sharing New Music in Community
@@ -145,7 +145,7 @@ URL:https://www.viewcy.com/event/tastemakers_club_sha
 END:VEVENT
 BEGIN:VEVENT
 UID:08693b01-b9f9-44a4-897d-c2dd1e321e88@viewcy.olio
-DTSTAMP:20261211T055649Z
+DTSTAMP:20261212T055616Z
 DTSTART:20270107T003000Z
 DTEND:20270107T023000Z
 SUMMARY:Live Music Night: Local Frequencies\, The NYC Sound
@@ -207,7 +207,7 @@ URL:https://www.viewcy.com/event/live_music_night_nat
 END:VEVENT
 BEGIN:VEVENT
 UID:262c365b-3b67-42b7-a22d-f376ef9402b7@viewcy.olio
-DTSTAMP:20261211T055649Z
+DTSTAMP:20261212T055616Z
 DTSTART:20270113T000000Z
 DTEND:20270113T013000Z
 SUMMARY:Pay Attention Poetry Club
@@ -234,7 +234,7 @@ URL:https://www.viewcy.com/event/pay_attention_poetry
 END:VEVENT
 BEGIN:VEVENT
 UID:d5a2b78f-dcd5-4965-a7ba-28e889449384@viewcy.olio
-DTSTAMP:20261211T055649Z
+DTSTAMP:20261212T055616Z
 DTSTART:20270115T170000Z
 DTEND:20270122T180000Z
 SUMMARY:OlioTrip Guatemala: From Antigua to Lake Atitlán
@@ -282,7 +282,7 @@ URL:https://www.viewcy.com/event/oliotrip_guatemala_o
 END:VEVENT
 BEGIN:VEVENT
 UID:fca9d00f-07ee-4490-a56c-5a0d48d42b65@viewcy.olio
-DTSTAMP:20261211T055649Z
+DTSTAMP:20261212T055616Z
 DTSTART:20270119T000000Z
 DTEND:20270119T020000Z
 SUMMARY:Good Grief: A 4-part Writing Workshop
@@ -330,8 +330,34 @@ DESCRIPTION:Good Grief: a 4-part writing workshop with Professor Alexandra
 URL:https://www.viewcy.com/event/good_grief_a_4part
 END:VEVENT
 BEGIN:VEVENT
+UID:7f1dc3f1-5a28-4a6b-a98f-516d2aa04ee9@viewcy.olio
+DTSTAMP:20261212T055616Z
+DTSTART:20270120T000000Z
+DTEND:20270120T013000Z
+SUMMARY:Tech Skeptics Club 
+DESCRIPTION:Olio Tech Skeptics ClubHave you ever had the urge to throw your
+  phone in the nearest body of water? Does the unchecked proliferation of A
+ I make you scratch your head? Tech Skeptics Club might be for you!&nbsp\;O
+ ur group is a place for anyone who is curious\, critical or unsure about t
+ he impact technology has on our attention\, social fabric\, relationships\
+ , labor and more.&nbsp\;We will be reading\, watching and engaging in conv
+ ersation about our personal and collective experiences with technology–a
+ nd what we can do as concerned citizens who value human connection\, commu
+ nity\, and a more just society.&nbsp\;Potential texts include: “The Atte
+ ntion Merchants” by Tim Wu\, “Stolen Focus” by Johann Hari\, “Empi
+ re of AI” by Karen Hao\, “Technofeudalism” by Yanis Varoufakis\, and
+  “Attensity” by the Friends of Attention. The only prerequisite to joi
+ n is that you are alive and feeling in this uncertain\, highly-digitized w
+ orld! Meetings will be hosted by members\, Molly and Morgan once a month o
+ n Tuesday nights\, 7-8:30pm\, at the Olio Lighthouse. All you need is a no
+ tebook\, pen\, and the desire to connect with people in an open minded set
+ ting.&nbsp\;\n\nTickets & info: https://www.viewcy.com/event/tech_skeptics
+ _club
+URL:https://www.viewcy.com/event/tech_skeptics_club
+END:VEVENT
+BEGIN:VEVENT
 UID:88620976-d131-4ecd-b37d-a230905b65d7@viewcy.olio
-DTSTAMP:20261211T055649Z
+DTSTAMP:20261212T055616Z
 DTSTART:20270210T000000Z
 DTEND:20270210T023000Z
 SUMMARY:Family Constellations: Rewriting the Patterns in our Relationships\
