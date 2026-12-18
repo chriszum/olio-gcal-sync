@@ -6,56 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Olio Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:c63551da-7780-4789-98a9-013270ddaa8a@viewcy.olio
-DTSTAMP:20261217T175639Z
-DTSTART:20261218T000000Z
-DTEND:20261218T023000Z
-SUMMARY:Olio Film Club: Hirokazu Kore-eda's After Life
-DESCRIPTION:Join us for the very first screening of Olio's new Film Club!Po
- pcorn and wine included in your member ticket &lt\;3&nbsp\;About the film:
- &nbsp\;One of the most heartfelt and empathetic Japanese filmmakers workin
- g today\, Hirokazu Kore-eda ventured into the speculative for his 1998 sop
- homore film\, After Life\, where he introduces one of the most interesting
-  concepts for the afterlife ever glimpsed in cinema: a way station of memo
- ry. In this fantastical feature with sometimes documentary sensibilities\,
-  the newly deceased are interviewed and asked to choose the fondest memory
-  from their lives\, after which the staff members of the afterlife are tas
- ked with building them—literally\, physically—as one would do for\, sa
- y\, the set of a stage play. It's in these nostalgic sets where the newly 
- deceased will then spend eternity\, or so we're told\, and thus these tran
- sient souls think long and hard about what meant the most to them when the
- y lived.The result is a moving film by a then-fledgling director who would
-  quickly become one of Japan's most sentimental directors in the twenty-fi
- rst century with films like Our Little Sister\, Monster\, and\, very soon\
- , Look Back\, which premieres nationwide in January. An early but miraculo
- usly mature Kore-eda breakthrough\, After Life is both surreal and dreamy 
- in its imagination of life after death but still grounded in the reality o
- f what makes us human\, and right now particularly feels like the right ti
- me to watch it. The weather is getting colder in New York\, and the tumult
- uous year of 2026 is coming to a close. These days\, we might find ourselv
- es in a similar kind of introspection asked of the newly deceased in After
-  Life even though\, of course\, we're still alive: We reflect on how the y
- ear went just as we ponder what we hope for the next\, and we can't help b
- ut think about\, for better or for worse\, how things are for us right now
- . Just shy of this New Year\, join us at the Lighthouse for not only a fil
- m screening of a wonderful film but also a moment of self-reflection.Hoste
- d by Olio member\, Bea Phi -&nbsp\;Bea Phi is a Vietnamese American film c
- ritic and editor based in Brooklyn. A longtime admirer and student of clas
- sic Asian cinema\, they hope to help introduce both its canonical movies a
- nd hidden gems to enthusiastic and thoughtful audiences in New York City l
- ike those in Olio.The evening:&nbsp\;Doors open at 7:00pmIntro and film ki
- cks off at 7:30pmChill and chat from 9:30ishTo join this event\, become a 
- member (at any level) which gives you two Olios each month for the price o
- f one. Clubs are by members\, for members.&nbsp\; They are smaller events 
- and benefit from having familiar faces who are committed to the community 
- in the room and we'd love to have you there! If you have any questions abo
- ut Olio membership feel free to reach out to us at hi@olio.rsvp&nbsp\;\n\n
- Tickets & info: https://www.viewcy.com/event/olio_film_club_hirok
-URL:https://www.viewcy.com/event/olio_film_club_hirok
-END:VEVENT
-BEGIN:VEVENT
 UID:0137d95a-5af1-4d93-b144-bd7f1a36068f@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20261222T000000Z
 DTEND:20261222T020000Z
 SUMMARY:Olio Parallel Play: Winter Solstice Edition
@@ -87,7 +39,7 @@ URL:https://www.viewcy.com/event/olio_parallel_play_w
 END:VEVENT
 BEGIN:VEVENT
 UID:86de8792-1833-4b36-9efa-9c23c6a3ca1b@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20270101T020000Z
 DTEND:20270101T080000Z
 SUMMARY:NYE at the Olio Lighthouse 
@@ -113,7 +65,7 @@ URL:https://www.viewcy.com/event/party_on_the_middle_p
 END:VEVENT
 BEGIN:VEVENT
 UID:0ff14bf2-d7d5-4343-aeb1-82d2ac8913fc@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20270104T170000Z
 DTEND:20270104T180000Z
 SUMMARY:The Olio Artist's Way
@@ -138,7 +90,7 @@ URL:https://www.viewcy.com/event/the_artists_way_w_o
 END:VEVENT
 BEGIN:VEVENT
 UID:97e88b1a-e633-4694-bef6-255489edc5e3@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20270106T000000Z
 DTEND:20270106T013000Z
 SUMMARY:Tastemakers Club: Sharing New Music in Community
@@ -170,7 +122,7 @@ URL:https://www.viewcy.com/event/tastemakers_club_sha
 END:VEVENT
 BEGIN:VEVENT
 UID:08693b01-b9f9-44a4-897d-c2dd1e321e88@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20270107T003000Z
 DTEND:20270107T023000Z
 SUMMARY:Live Music Night: Local Frequencies\, The NYC Sound
@@ -232,7 +184,7 @@ URL:https://www.viewcy.com/event/live_music_night_nat
 END:VEVENT
 BEGIN:VEVENT
 UID:262c365b-3b67-42b7-a22d-f376ef9402b7@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20270113T000000Z
 DTEND:20270113T013000Z
 SUMMARY:Pay Attention Poetry Club
@@ -259,7 +211,7 @@ URL:https://www.viewcy.com/event/pay_attention_poetry
 END:VEVENT
 BEGIN:VEVENT
 UID:d5a2b78f-dcd5-4965-a7ba-28e889449384@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20270115T170000Z
 DTEND:20270122T180000Z
 SUMMARY:OlioTrip Guatemala: From Antigua to Lake Atitlán
@@ -307,7 +259,7 @@ URL:https://www.viewcy.com/event/oliotrip_guatemala_o
 END:VEVENT
 BEGIN:VEVENT
 UID:fca9d00f-07ee-4490-a56c-5a0d48d42b65@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20270119T000000Z
 DTEND:20270119T020000Z
 SUMMARY:Good Grief: A 4-part Writing Workshop
@@ -356,7 +308,7 @@ URL:https://www.viewcy.com/event/good_grief_a_4part
 END:VEVENT
 BEGIN:VEVENT
 UID:7f1dc3f1-5a28-4a6b-a98f-516d2aa04ee9@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20270120T000000Z
 DTEND:20270120T013000Z
 SUMMARY:Tech Skeptics Club 
@@ -382,7 +334,7 @@ URL:https://www.viewcy.com/event/tech_skeptics_club
 END:VEVENT
 BEGIN:VEVENT
 UID:88620976-d131-4ecd-b37d-a230905b65d7@viewcy.olio
-DTSTAMP:20261217T175639Z
+DTSTAMP:20261218T174424Z
 DTSTART:20270210T000000Z
 DTEND:20270210T023000Z
 SUMMARY:Family Constellations: Rewriting the Patterns in our Relationships\
