@@ -7,7 +7,7 @@ X-WR-CALNAME:Olio Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 UID:86de8792-1833-4b36-9efa-9c23c6a3ca1b@viewcy.olio
-DTSTAMP:20261227T180622Z
+DTSTAMP:20261228T223726Z
 DTSTART:20270101T020000Z
 DTEND:20270101T080000Z
 SUMMARY:NYE at the Olio Lighthouse 
@@ -33,7 +33,7 @@ URL:https://www.viewcy.com/event/party_on_the_middle_p
 END:VEVENT
 BEGIN:VEVENT
 UID:0ff14bf2-d7d5-4343-aeb1-82d2ac8913fc@viewcy.olio
-DTSTAMP:20261227T180622Z
+DTSTAMP:20261228T223726Z
 DTSTART:20270104T170000Z
 DTEND:20270104T180000Z
 SUMMARY:The Olio Artist's Way
@@ -58,7 +58,7 @@ URL:https://www.viewcy.com/event/the_artists_way_w_o
 END:VEVENT
 BEGIN:VEVENT
 UID:97e88b1a-e633-4694-bef6-255489edc5e3@viewcy.olio
-DTSTAMP:20261227T180622Z
+DTSTAMP:20261228T223726Z
 DTSTART:20270106T000000Z
 DTEND:20270106T013000Z
 SUMMARY:Tastemakers Club: Sharing New Music in Community
@@ -89,11 +89,33 @@ DESCRIPTION:Tastemakers is a club for building community through sharing mu
 URL:https://www.viewcy.com/event/tastemakers_club_sha
 END:VEVENT
 BEGIN:VEVENT
+UID:c014cc49-8f73-4a3f-afe9-36462d3a485e@viewcy.olio
+DTSTAMP:20261228T223726Z
+DTSTART:20270106T123000Z
+DTEND:20270106T133000Z
+SUMMARY:Morning Meditation Club
+DESCRIPTION:Come sit\, get curious\, and explore the mind with Lama Lekshe\
+ , an experienced teacher in the Tibetan Buddhist tradition. Each week\, we
+ 'll spend 30 minutes meditating together\, followed by 30 minutes of open 
+ Q&amp\;A. Bring your meditation questions\, big or small\, or no questions
+  at all. Everyone is welcome\, and no experience is necessary. Feel free t
+ o stick around and chat with us afterward!Note\, Lama Lekshe lives in Port
+ land\, Oregon and will be leading the meditation session on zoom while all
+  of us gather together at the Lighthouse. Olio member and student of Leksh
+ e's\, David Zangwill manages the space and facilitates this club :)&nbsp\;
+ 7:15am - doors open7:30am - Meditation begins (please don't ring the doorb
+ ell after this time)&nbsp\;8:00am - Q&amp\;A followed by coffee and chatti
+ ng.&nbsp\;We'll have bagels and coffee for the first meeting!&nbsp\;\n\nTi
+ ckets & info: https://www.viewcy.com/event/morning_meditation_cl
+URL:https://www.viewcy.com/event/morning_meditation_cl
+END:VEVENT
+BEGIN:VEVENT
 UID:08693b01-b9f9-44a4-897d-c2dd1e321e88@viewcy.olio
-DTSTAMP:20261227T180622Z
+DTSTAMP:20261228T223726Z
 DTSTART:20270107T003000Z
 DTEND:20270107T023000Z
-SUMMARY:Live Music Night: Local Frequencies\, The NYC Sound
+SUMMARY:Local Frequencies and The Sounds of NYC: From Salsa & Jazz to Punk 
+ and Hip Hop 
 DESCRIPTION:This evening is all about exploring the music\, art\, and socia
  l histories that have shaped New York City's creative identity from the gr
  ound up. Hosted at Olio Lighthouse in Brooklyn\, we'll gather to discuss h
@@ -152,7 +174,7 @@ URL:https://www.viewcy.com/event/live_music_night_nat
 END:VEVENT
 BEGIN:VEVENT
 UID:262c365b-3b67-42b7-a22d-f376ef9402b7@viewcy.olio
-DTSTAMP:20261227T180622Z
+DTSTAMP:20261228T223726Z
 DTSTART:20270113T000000Z
 DTEND:20270113T013000Z
 SUMMARY:Pay Attention Poetry Club
@@ -179,7 +201,7 @@ URL:https://www.viewcy.com/event/pay_attention_poetry
 END:VEVENT
 BEGIN:VEVENT
 UID:d5a2b78f-dcd5-4965-a7ba-28e889449384@viewcy.olio
-DTSTAMP:20261227T180622Z
+DTSTAMP:20261228T223726Z
 DTSTART:20270115T170000Z
 DTEND:20270122T180000Z
 SUMMARY:OlioTrip Guatemala: From Antigua to Lake Atitlán
@@ -227,7 +249,7 @@ URL:https://www.viewcy.com/event/oliotrip_guatemala_o
 END:VEVENT
 BEGIN:VEVENT
 UID:fca9d00f-07ee-4490-a56c-5a0d48d42b65@viewcy.olio
-DTSTAMP:20261227T180622Z
+DTSTAMP:20261228T223726Z
 DTSTART:20270119T000000Z
 DTEND:20270119T020000Z
 SUMMARY:Good Grief: A 4-part Writing Workshop
@@ -276,7 +298,7 @@ URL:https://www.viewcy.com/event/good_grief_a_4part
 END:VEVENT
 BEGIN:VEVENT
 UID:7f1dc3f1-5a28-4a6b-a98f-516d2aa04ee9@viewcy.olio
-DTSTAMP:20261227T180622Z
+DTSTAMP:20261228T223726Z
 DTSTART:20270120T000000Z
 DTEND:20270120T013000Z
 SUMMARY:Tech Skeptics Club 
@@ -301,8 +323,58 @@ DESCRIPTION:Olio Tech Skeptics ClubHave you ever had the urge to throw your
 URL:https://www.viewcy.com/event/tech_skeptics_club
 END:VEVENT
 BEGIN:VEVENT
+UID:acfb1b7a-0f97-4820-a263-8eb1c36df7e6@viewcy.olio
+DTSTAMP:20261228T223726Z
+DTSTART:20270127T000000Z
+DTEND:20270127T020000Z
+SUMMARY:The Scarlet Letter: High School's Most Erotic Book
+DESCRIPTION:Books You (Didn’t) Read in High School&nbsp\;An occasional Ol
+ io series taught by Hannah Gould\, high school English and theater teacher
+  who knows how to make all the books fun. For each book\, Hannah will give
+  a short lecture about the cultural context\, overarching themes of the bo
+ ok\, and/or connections to other relevant texts. Then we’ll dive into a 
+ close reading of a passage or two followed by full group discussion.&nbsp\
+ ;In our first edition of the books you didn't read in high school\, we'll 
+ be looking at The Scarlet Letter by Nathaniel Hawthorne. Hot Take: The Sca
+ rlet Letter is the most erotic book taught in high school. Also the witchi
+ est! We’ll start with a lecture about materialism (physiognomy and phleg
+ m!) and then we’ll do a close reading of Hester and Dimmesdale’s sexy 
+ rendezvous by the swirling eddies of the babbling brook and the kinky S&am
+ p\;M vibe between Dimmesdale and Chillingworth. Everyone is welcome\, rega
+ rdless of if you've read the novel or if it's brand new to you.&nbsp\;The 
+ evening: 7:00pm - doors open\, grab a drink and meet the others in the roo
+ m&nbsp\;7:30pm - The Olio begins&nbsp\;8:30pm - We wind down and hang in t
+ he space\, buzzing with our ideas and excitements from the lecture and mov
+ e into an informal discussion vibe.&nbsp\;Put simply by one of our Olio me
+ mbers: "Olio reading nights are like the book club that I actually want to
+  be a part of. It's so much more fun to engage with these texts as a group
+  and with a teacher than as a solo activity." &nbsp\;Our teacher for the e
+ vening:&nbsp\;Hannah Gould is an educator with experience teaching every a
+ ge group and nearly every subject that can be used for creative expression
+ . Hannah has degrees in Russian Literature\, Education\, and Theater Produ
+ ction\, and they are currently training in Meisner acting technique at the
+  Maggie Flanigan Conservatory. Hannah also works as a playwright\, directo
+ r\, actor\, and producer. They are the founder of Play: An Orbital Theater
+  Company which is dedicated to play as the radical acceptance of ALL emoti
+ ons and theater as ritual.&nbsp\;Think Olio is an ongoing experiment in li
+ felong learning. We are a community of open-minded people who gather to ex
+ change ideas with new friends and connect over art\, literature\, and phil
+ osophy. Check out our full calendar Our $30 membership gives you two event
+ s for the price of one!An Olio is what we call the social learning events 
+ we've been organizing since 2015. A blend between a lecture and a house pa
+ rty\, Olios are led by a teacher who loves sharing their passions and the 
+ room is filled with curious\, open-minded New Yorkers.Our goal is to spark
+  new perspectives\, ignite curiosity\, and enjoy ourselves socially—an a
+ lternative to typical nightlife options.Disclaimer: By purchasing a ticket
+ \, you agree to have your photo/video used for social media/marketing mate
+ rials. If you prefer to not have your photo taken\, feel free to send us a
+  note. Photo by Zhi-Da Zhong\n\nTickets & info: https://www.viewcy.com/eve
+ nt/the_scarlett_letter
+URL:https://www.viewcy.com/event/the_scarlett_letter
+END:VEVENT
+BEGIN:VEVENT
 UID:88620976-d131-4ecd-b37d-a230905b65d7@viewcy.olio
-DTSTAMP:20261227T180622Z
+DTSTAMP:20261228T223726Z
 DTSTART:20270210T000000Z
 DTEND:20270210T023000Z
 SUMMARY:Family Constellations: Rewriting the Patterns in our Relationships\
@@ -354,5 +426,53 @@ DESCRIPTION:Family Constellations: A 3-Part Olio Series with Luisa MuhrTues
  ugh healing movements\, deeply rooted in their family system."\n\nTickets 
  & info: https://www.viewcy.com/event/family_constellations_1
 URL:https://www.viewcy.com/event/family_constellations_1
+END:VEVENT
+BEGIN:VEVENT
+UID:ab969ec2-19e3-4284-8d6a-24d14eaa567e@viewcy.olio
+DTSTAMP:20261228T223726Z
+DTSTART:20270216T003000Z
+DTEND:20270216T020000Z
+SUMMARY:Shades of YOU: An Acting Workshop to Wake You Up! 
+DESCRIPTION:Shades of YOU: An Acting Workshop to Wake You Up! Monday evenin
+ gs\, 7:30-9:00pm&nbsp\; 2/15\, 2/22\, 3/1\, and 3/8&nbsp\;This four-part e
+ nsemble-based Olio workshop will introduce a variety of acting techniques 
+ – (including clown and Meisner exercises\, improv games and scene work) 
+ – to wake you up to the living\, present moment. We will explore depth a
+ nd range of emotions. We will practice authentic\, truthful responses. We 
+ will get in touch with our inner weirdos. We will learn how to be ourselve
+ s in all our different shades.&nbsp\;Shades of YOU is open to all experien
+ ce levels. Whether you’re a trained actor or you’ve never been on stag
+ e\, this class will meet you where you are. Taking part in this workshops 
+ will help you expand your emotional\, physical\, and vocal range. It will 
+ give you an opportunity to play and have fun. It will facilitate deep conn
+ ections with fellow human beings. It will probably help you be present out
+ side of class as well.&nbsp\;Each class will begin with a robust physical\
+ , vocal\, and imaginative warm up. Then…&nbsp\;Session 1 (2/15) -&nbsp\;
+ We’ll start getting silly with clown exercises to build comfort and trus
+ t as an ensemble and to break the barrier of conventional social norms. Wi
+ th small-scale group\, partner\, and individual activities\, we’ll give 
+ ourselves permission to be silly\, weird\, awkward\, angry\, sad\, joyful\
+ , and whatever else we want to be.&nbsp\;Session 2 (2/22...whoa lots of 2'
+ s!) -&nbsp\;Continuing to use clown as our foundational vocabulary\, we wi
+ ll build our group dynamics using the grammar of improv. With short form g
+ ames and exercises\, we’ll learn that there are no mistakes\, and that p
+ ossibilities abound when we say “yes\, and!”&nbsp\;Session 3 (3/1) -&n
+ bsp\;In the third session\, we will continue building our clownish improvi
+ sational skills and learn some basic Meisner partner exercises to practice
+  being present and responding with an authentic impulse.&nbsp\;Session 4 (
+ 3/8) -&nbsp\;In our final class\, I will introduce very simple scripts. We
+  will use clown\, improv\, and Meisner technique to find the space for our
+  authentic selves between the lines. Where will these scenes go? What will
+  they mean? That’s anyone’s guess…&nbsp\;Instructor: Hannah Gould&nb
+ sp\;Hannah Gould is an educator with experience teaching every age group a
+ nd nearly every subject that can be used for creative expression. Hannah h
+ as degrees in Russian Literature\, Education\, and Theater Production\, an
+ d they are currently training in Meisner acting technique at the Maggie Fl
+ anigan Conservatory. Hannah also works as a playwright\, director\, actor\
+ , and producer. They are the founder of Play: An Orbital Theater Company w
+ hich is dedicated to play as the radical acceptance of ALL emotions and th
+ eater as ritual.&nbsp\;\n\nTickets & info: https://www.viewcy.com/event/sh
+ ades_of_you_an_act
+URL:https://www.viewcy.com/event/shades_of_you_an_act
 END:VEVENT
 END:VCALENDAR
